@@ -1,0 +1,49 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$Z0E0sD8t8r$V8L9Y9xZl7q1K1e4t5b5c7x5r7L9Y9xZl7q1K1e4t5c=",
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "",
+      "last_name": "",
+      "email": "admin@example.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2023-10-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": {
+      "name": "Электроника",
+      "slug": "electronics",
+      "image": ""
+    }
+  },
+  {
+    "model": "catalog.subcategory",
+    "pk": 1,
+    "fields": {
+      "name": "Смартфоны",
+      "slug": "smartphones",
+      "image": "",
+      "category": 1
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "name": "IPhone 15 Pro",
+      "slug": "iphone-15-pro",
+      "subcategory": 1,
+      "price": "999.00",
+      "image_small": "",
+      "image_medium": "",
+      "image_large": ""
+    }
+  }
+]
